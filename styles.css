@@ -12,6 +12,27 @@ body {
     display: flex;
 }
 
+label {
+    font-family: 'Arial', sans-serif;
+}
+
+input {
+    padding: 0.3rem;
+    font-size: 0.9rem;
+    border: 1px solid #dcdad9;
+    border-radius: 3px;
+}
+
+input:focus {
+    outline: none;
+    border: 1px solid blue;
+    box-shadow: 2px 3px 4px #dcdad9;
+}
+
+input:user-invalid {
+    border: 1px solid red;
+}
+
 .signup-left {
     flex: 3;
     background-image: url(images/floral-background.jpg);
@@ -71,9 +92,6 @@ body {
     margin-right: 10rem;
 }
 
-.instructions p {
-}
-
 .instructions p + p {
     margin-top: 1.5rem;
     margin-bottom: 4rem;
@@ -82,5 +100,29 @@ body {
 .signup-right .signup-form {
     min-height: 21rem;
 
-    box-shadow: 2px 3px 3px #f0efed;
+    display: flex;
+    flex-direction: column;
+
+    box-shadow: 3px 4px 5px #dcdad9;
+}
+
+.signup-form h1 {
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.form-row {
+    display: flex;
+    gap: 6rem;
+
+    margin: 1rem 3rem;
+    width: calc(100% - 6rem);
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+
+    width: 33%;
 }

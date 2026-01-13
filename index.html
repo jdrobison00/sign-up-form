@@ -27,6 +27,55 @@
         </div>
         <form action="" method="post" class="signup-form">
             <h1>Let's do this!</h1>
+            <div class="form-row">
+                <div class="field">
+                    <label for="first-name">FIRST NAME</label>
+                    <input id="first-name" 
+                           type="text" 
+                           name="name" 
+                           minlength="1"
+                           maxlength="30"
+                           required>
+                </div>
+                <div class="field">
+                    <label for="last-name">LAST NAME</label>
+                    <input type="text" 
+                           id="last-name" 
+                           name="surname"
+                           minlength="1"
+                           maxlength="30">
+                </div>
+            </div>
+            <div class="form-row">
+                <div class="field">
+                    <label for="email">EMAIL</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="field">
+                    <label for="phone">PHONE</label>
+                    <input type="tel" id="phone" name="phone" maxlength="11" minlength="7">
+                </div>
+            </div>
+            <div class="form-row">
+                <div class="field">
+                    <label for="pw">PASSWORD</label>
+                    <input type="password" 
+                           id="pw" 
+                           name="pw" 
+                           minlength="7"
+                           maxlength="30"
+                           required>
+                </div>
+                <div class="field">
+                    <label for="pw-confirm">CONFIRM PASSWORD</label>
+                    <input type="password" 
+                           id="pw-confirm" 
+                           name="pw-confirm" 
+                           minlength="7"
+                           maxlength="30"
+                           required>
+                </div>
+            </div>
         </form>
     </div>
 </body>
