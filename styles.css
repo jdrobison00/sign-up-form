@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Uncial+Antiqua&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+}
+
+.signup-left {
+    flex: 3;
+    background-image: url(images/floral-background.jpg);
+    height: max(100vh, 100%);
+    background-position: center;
+    background-size: cover;
+}
+
+.signup-title {
+    background-color: #391d17;
+    opacity: 40%;
+
+    height: 8rem;
+    width: 100%;
+    margin-top: 10rem;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.signup-title img {
+    height: 90%;
+}
+
+.signup-title h1 {
+    margin-left: 1rem;
+    font-family: 'Uncial Antiqua', sans-serif;
+    font-size: 3.5rem;
+    color: white;
+}
+
+.signup-right {
+    flex: 5;
+    display: flex;
+    flex-direction: column;
+
+    height: 100%;
+}
+
+.instructions {
+    height: 21rem;
+    background-color: #f0efed;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+
+.instructions p,
+.signup-form h1 {
+    font-family: 'Arial', sans-serif;
+    font-weight: 600;
+    font-size: 1.5rem;
+
+    margin-left: 3rem;
+    margin-right: 10rem;
+}
+
+.instructions p {
+}
+
+.instructions p + p {
+    margin-top: 1.5rem;
+    margin-bottom: 4rem;
+}
+
+.signup-right .signup-form {
+    min-height: 21rem;
+
+    box-shadow: 2px 3px 3px #f0efed;
+}
