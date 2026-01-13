@@ -35,6 +35,10 @@ input:user-invalid {
 
 .signup-left {
     flex: 3;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
     background-image: url(images/floral-background.jpg);
     height: max(100vh, 100%);
     background-position: center;
@@ -65,6 +69,24 @@ input:user-invalid {
     color: white;
 }
 
+.attribution {
+    margin-bottom: 0.8rem;
+    margin-top: auto;
+    width: 100%;
+    text-align: center;
+
+    padding: 0.3rem;
+    background-color: #391d17;
+    opacity: 40%;
+
+    color: white;
+    font-family: 'Arial', sans-serif;
+}
+
+.attribution a {
+    color: white;
+}
+
 .signup-right {
     flex: 5;
     display: flex;
@@ -74,7 +96,7 @@ input:user-invalid {
 }
 
 .instructions {
-    height: 21rem;
+    height: 18rem;
     background-color: #f0efed;
 
     display: flex;
@@ -98,6 +120,16 @@ input:user-invalid {
 }
 
 .signup-right .signup-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.signup-form h1 {
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.signup-form .inputs {
     min-height: 21rem;
 
     display: flex;
@@ -106,9 +138,19 @@ input:user-invalid {
     box-shadow: 3px 4px 5px #dcdad9;
 }
 
-.signup-form h1 {
-    margin-top: 1.5rem;
-    margin-bottom: 1.5rem;
+.signup-form button {
+    width: 27%;
+
+    margin: 2rem 3rem;
+    padding: 1rem 3rem;
+
+    border: none;
+    border-radius: 5px;
+    box-shadow: 2px 3px 4px #dcdad9;
+
+    font-size: 1rem;
+    color: white;
+    background-color: #c5535b;
 }
 
 .form-row {
@@ -125,4 +167,13 @@ input:user-invalid {
     gap: 0.2rem;
 
     width: 33%;
+}
+
+.signup-form p {
+    margin-left: 3rem;
+    font-family: "Arial", sans-serif;
+}
+
+.signup-form a {
+    color: #c5535b;
 }
